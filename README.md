@@ -20,7 +20,7 @@ Download the CAMS global atmospheric composition forecasts from the [Copernicus 
 
 ## Requirements
 
-**Python**: xarray, pandas, numpy, openpyxl
+**Python**: xarray, pandas, numpy, netCDF4, openpyxl
 
 **R**: readxl, lme4, lmerTest, broom.mixed, dplyr, tidyr, ggplot2, writexl
 
