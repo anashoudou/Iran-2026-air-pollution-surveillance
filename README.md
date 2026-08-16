@@ -4,8 +4,7 @@ Code for "Conflict-related environmental exposures and the limits of air-polluti
 Code accompanying:
 
 > Houdou, A., Kioumourtzoglou, M.-A., Ritz, B., Grady, S., Menouni, A., Wells, E. M., Balaw, G.,
-> Kogevinas, M., Al-Delaimy, W. K. Conflict-Related Environmental Exposures and the Limits of
-> Air-Pollution Surveillance during the 2026 Iran War. 2026.
+> Kogevinas, M., Al-Delaimy, W. K. Conflict-related environmental exposures and the limits of air-pollution surveillance during the 2026 Iran war. 2026.
 > [DOI once available]
 
 ## What this does
