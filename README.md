@@ -15,10 +15,8 @@ Two notebooks that together build and analyze site-level air-pollution dataset f
 
 ## Data
 
-Raw CAMS atmospheric composition data are not redistributed here (large, and available directly from the source). Download the CAMS global atmospheric composition forecasts from the [Copernicus Atmosphere Data Store](https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts) (free registration required) and arrange as `YYYY-MM/data_sfc.nc` and `YYYY-MM/data_plev.nc` per month, matching the layout expected by `01_create_dataframe.ipynb`.
+Download the CAMS global atmospheric composition forecasts from the [Copernicus Atmosphere Data Store](https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts) in compliance with the CAMS and the Copernicus license agreements (https://atmosphere.copernicus.eu/sites/default/files/repository/CAMS_data_license.pdf and (https://apps.ecmwf.int/datasets/licences/copernicus/).
 
-`sites.xlsx` (included) lists the 25 sites' coordinates and how many nearest CAMS grid cells
-to extract for each.
 
 ## Requirements
 
@@ -29,10 +27,7 @@ to extract for each.
 ## Running
 
 1. Run `01_create_dataframe.ipynb` end to end to produce `dataframe_all_cities.xlsx`.
-2. Run `02_analysis.ipynb` to fit the models and generate the figures.
-
-## Citation
-
+2. Run `02_analysis.ipynb` to fit the models.
 
 ## License
 
