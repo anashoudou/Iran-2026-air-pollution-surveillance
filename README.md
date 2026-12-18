@@ -26,13 +26,9 @@ Download the CAMS global atmospheric composition forecasts from the [Copernicus 
 
 ## Running
 
-1. Run `01_create_dataframe.ipynb` (writing in Python) end to end to produce `dataframe_all_cities.xlsx`.
+1. Run `01_create_dataframe.ipynb` (writing in Python) to produce `dataframe_all_cities.xlsx`.
 2. Run `02_analysis.ipynb` (writing in R) to fit the models.
 
 ## License
 
 MIT — see `LICENSE`.
-
-## Contact
-
-Anass Houdou, Herbert Wertheim School of Public Health and Human Longevity Science, University of California San Diego — [anhoudou@health.ucsd.edu]
