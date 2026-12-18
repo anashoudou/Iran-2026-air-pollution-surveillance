@@ -33,7 +33,7 @@ The processed data used in the analysis are also available in the `data` folder.
 
 ## Running
 
-1. Run `01_create_dataframe.ipynb` (Python) to produce the two dataframes, or use those in the `data` folder.
+1. Run `01_create_dataframe.ipynb` (Python) to produce the two dataframes.
 2. Run `02_analysis_with_DK.ipynb` and `02_analysis_with_no_DK.ipynb` (R) to fit the models.
 
 ## License
